@@ -2,10 +2,6 @@
 
 Code accompanying the manuscript:
 
-> Elgendy, O., Barneih, F., Torfa, W., Giwa, A., Ademola, H., & Al Shehhi, M. R.
-> *A multi-country benchmark of AutoML-based monthly groundwater level
-> forecasting using the Global Groundwater Monitoring Network (GGMN).*
-> Submitted to Computers & Geosciences (2026).
 
 The pipeline harmonises raw GGMN archives from 32 countries, fits an
 AutoGluon-TimeSeries model portfolio (classical, machine-learning and
